@@ -51,7 +51,6 @@ Me esfuerzo por escribir código limpio, accesible, eficiente y fácil de manten
 
 ## 📬 Conecta conmigo
 
-- 🌐 [aitorcachero.dev](https://aitorcachero.dev) *(si tienes dominio propio)*
 - 💼 [LinkedIn](https://www.linkedin.com/in/aitorcachero/)
 - 📫 [aitor.cachero@gmail.com](mailto:aitor.cachero@gmail.com)
 
