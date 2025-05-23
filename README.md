@@ -1,6 +1,14 @@
+# 👋 ¡Hola! Soy Aitor Cachero
+
+Desarrollador web frontend con foco en **React** y tecnologías modernas del ecosistema JavaScript. Me especializo en construir interfaces eficientes, modulares y escalables, cuidando tanto la experiencia de usuario como la calidad del código. Soy curioso, autodidacta y disfruto compartiendo lo que aprendo a través de proyectos y paquetes open source.
+
+📦 También publico utilidades y componentes en [**npmjs.com/~aicadev**](https://www.npmjs.com/~aicadev)
+
+---
+
 # 🚀 Repositorio Especial de Aitor Cachero – Desarrollo Web con React
 
-¡Hola! Soy **Aitor Cachero**, desarrollador web especializado en **React**. Este repositorio es una selección de mis mejores proyectos, prácticas y recursos que representan mi experiencia y pasión por el desarrollo frontend moderno.
+Este repositorio es una selección de mis mejores proyectos, prácticas y recursos que representan mi experiencia como desarrollador React y mi enfoque profesional.
 
 ## 🧰 Tecnologías y Herramientas
 
@@ -29,11 +37,13 @@
 | [JavaScript Playground](./projects/js-playground) | Plataforma interactiva para aprender JavaScript | React, CodeMirror |
 | [Task Manager App](./projects/task-manager-app) | Aplicación para gestionar tareas con login | React, Firebase |
 
-## 🎯 Objetivos del Repositorio
+## 📦 Paquetes en NPM
 
-- Consolidar mis conocimientos y prácticas con React
-- Compartir recursos y patrones útiles para otros desarrolladores
-- Servir como portafolio técnico y espacio de experimentación
+Estoy construyendo y manteniendo paquetes reutilizables para la comunidad:
+
+🔗 [**npmjs.com/~aicadev**](https://www.npmjs.com/~aicadev)
+
+> Incluye componentes React, utilidades de JavaScript y herramientas para mejorar el desarrollo frontend.
 
 ## 🧠 Filosofía de Desarrollo
 
@@ -41,10 +51,10 @@ Me esfuerzo por escribir código limpio, accesible, eficiente y fácil de manten
 
 ## 📬 Conecta conmigo
 
-- 🌐 [aitorcachero.dev](https://aitorcachero.dev) *(o tu dominio personalizado)*
-- 💼 [LinkedIn](https://linkedin.com/in/aitorcachero)
-- 📫 [aitorcachero@gmail.com](mailto:aitorcachero@gmail.com)
+- 🌐 [aitorcachero.dev](https://aitorcachero.dev) *(si tienes dominio propio)*
+- 💼 [LinkedIn](https://www.linkedin.com/in/aitorcachero/)
+- 📫 [aitor.cachero@gmail.com](mailto:aitor.cachero@gmail.com)
 
 ---
 
-> Gracias por visitar este repositorio. Si algo te parece útil, ¡no dudes en dejar una ⭐ o contactar conmigo!
+> Gracias por visitar este repositorio. Si algo te parece útil, ¡no dudes en dejar una ⭐ o contactarme!
