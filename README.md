@@ -33,7 +33,7 @@ Este repositorio es una selección de mis mejores proyectos, prácticas y recurs
 
 | Proyecto | Descripción | Stack |
 |---------|-------------|-------|
-| [Portfolio Web](https://github.com/aitorcachero/portfolio-aicadev) | Sitio personal para mostrar mi trabajo y habilidades ([Demo](https://portfolio-aicadev.vercel.app/)) | Astro, Tailwind |
+| [Portfolio Web](https://portfolio-aicadev.vercel.app/) | Sitio personal para mostrar mi trabajo y habilidades | Astro, Tailwind |
 | [TecnoStyle E-Commerce](https://github.com/aitorcachero/ecommerce-tecnostyle) | Tienda online con catálogo y carrito ([Demo](https://ecommerce-tecnostyle.vercel.app)) | JavaScript |
 | [Weather App](https://github.com/aitorcachero/weather-app) | Aplicación meteorológica en tiempo real ([Demo](https://weather-app-eight-eta-72.vercel.app)) | JavaScript |
 | [Lector CSV](https://github.com/aitorcachero/lector-csv) | Visor y lector de archivos CSV ([Demo](https://lector-csv.vercel.app)) | JavaScript |
